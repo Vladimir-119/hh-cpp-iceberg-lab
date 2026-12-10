@@ -48,7 +48,3 @@ mkdir -p evidence
 set -o pipefail
 .venv/bin/python -u silver.py 2>&1 | tee evidence/02-silver.log
 ```
-
-Для отчёта сохраните блоки `HW6 / SILVER — DATA QUALITY` и
-`HW6 / SILVER — ICEBERG PARTITIONS`. Первый показывает сверку ID и аномалии,
-второй показывает схему и физические партиции Iceberg.
