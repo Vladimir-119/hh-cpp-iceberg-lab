@@ -25,8 +25,4 @@ set -o pipefail
 .venv/bin/python -u gold_versions.py 2>&1 | tee evidence/04-gold-versions.log
 ```
 
-Для отчёта сохраните блоки `SNAPSHOT HISTORY` и `VERSION COMPARISON`.
-В `evidence/04-gold-new-medians.csv` сохраняются все стеки с новой
-доступной медианой.
-
 [PyIceberg API · операции с таблицами](https://py.iceberg.apache.org/api/)
