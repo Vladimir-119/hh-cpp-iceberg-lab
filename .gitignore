@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.DS_Store
+/lake/
+/.venv/
+__pycache__/
+/hh-cpp-iceberg-lab-*.zip
+Volkov_HW6_Iceberg_Report.docx
