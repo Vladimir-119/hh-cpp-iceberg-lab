@@ -40,7 +40,6 @@ set -o pipefail
 .venv/bin/python -u gold.py 2>&1 | tee evidence/03-gold.log
 ```
 
-Для отчёта сохраните блоки `HW3 RECONCILIATION` и `ICEBERG TAG` и три
-блока `TOP 10`. Таблица `evidence/03-gold-top10.csv` содержит все 30 строк,
+Таблица `evidence/03-gold-top10.csv` содержит все 30 строк,
 медианы по старому и новому правилам до применения порога, итоговую
 медиану при пороге 30 и признак публикации старого значения в ДЗ № 3.
