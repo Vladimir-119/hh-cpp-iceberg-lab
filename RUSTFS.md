@@ -49,11 +49,6 @@ set -o pipefail
 .venv/bin/python -u rustfs_migration.py 2>&1 | tee evidence/05-rustfs.log
 ```
 
-Для отчёта сохраните сверку таблиц, историю снапшотов Gold, чтение версий
-`hw3` и `main` и список объектов S3. Полный список сохраняется в
-`evidence/rustfs/05-rustfs-objects.csv`. В отчёт и репозиторий не
-включается `lake/rustfs.env`.
-
 Для остановки контейнера используйте `docker compose -f compose.rustfs.yml stop`
 в оболочке, где уже загружены переменные из `lake/rustfs.env`.
 Docker сохраняет данные в именованном томе.
